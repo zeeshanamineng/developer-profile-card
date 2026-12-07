@@ -7,6 +7,8 @@
   --primary-dark: #3730a3;
   --soft: #eef2ff;
   --border: #e2e8f0;
+  --accent: #0d9488;
+  --accent-dark: #0f766e;
 }
 
 * {
@@ -38,7 +40,8 @@ body {
 
 .banner {
   height: 110px;
-  background: linear-gradient(135deg, #4f46e5, #7c3aed 60%, #06b6d4);
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #334155 100%);
+  border-bottom: 4px solid var(--primary);
 }
 
 .header {
@@ -124,33 +127,39 @@ h2 {
 }
 
 .btn {
-  padding: 10px 20px;
+  padding: 10px 16px;
   border-radius: 10px;
   border: 1px solid var(--border);
   color: var(--text);
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   font-weight: 600;
-  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+              background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
 .btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+  border-color: var(--accent);
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(13, 148, 136, 0.4);
 }
 
 .btn--primary {
-  background: var(--primary);
-  border-color: var(--primary);
-  color: #fff;
+  background: #0f172a;
+  border-color: #0f172a;
+  color: #ffffff;
 }
-
 .btn--primary:hover {
-  background: var(--primary-dark);
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  border-color: #0f172a;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.4);
 }
 
 .btn:focus-visible {
-  outline: 3px solid #a5b4fc;
+  outline: 3px solid #5eead4;
   outline-offset: 2px;
 }
 
